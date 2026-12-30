@@ -1,4 +1,4 @@
-package Arrays;
+package Array;
 
 public class arrayBasics {
     public static void main(String[] args) {
@@ -11,6 +11,7 @@ public class arrayBasics {
         brr[1]=49;
         brr[2]=44;
         brr[3]=43;
+
 
     }
 }
