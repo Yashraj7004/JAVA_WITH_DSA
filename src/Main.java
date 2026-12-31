@@ -6,5 +6,11 @@ public class Main {
         for (int i = 1; i <= 5; i++) {
             System.out.println("i = " + i);
         }
+       /*
+       git add .
+        git commit -m "Update"
+        git push
+
+        */
     }
 }
